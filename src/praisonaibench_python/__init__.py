@@ -4,7 +4,7 @@ PraisonAI Bench Python Evaluator Plugin
 A comprehensive Python code evaluation plugin for PraisonAI Bench.
 Provides syntax checking, code execution, output comparison, and quality assessment.
 
-Author: PraisonAI Community
+Author: PraisonAI
 License: MIT
 """
 

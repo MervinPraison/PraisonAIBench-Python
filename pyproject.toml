@@ -9,10 +9,10 @@ description = "Python code evaluator plugin for PraisonAI Bench"
 readme = "README.md"
 license = {text = "MIT"}
 authors = [
-    {name = "PraisonAI Community"},
+    {name = "PraisonAI"},
 ]
 maintainers = [
-    {name = "PraisonAI Community"},
+    {name = "PraisonAI"},
 ]
 keywords = ["praisonaibench", "python", "evaluator", "plugin", "llm", "benchmark"]
 classifiers = [

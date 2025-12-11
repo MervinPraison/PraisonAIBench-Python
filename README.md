@@ -5,6 +5,7 @@
 [![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Code style: black](https://img.shields.io/badge/code%20style-black-000000.svg)](https://github.com/psf/black)
+[![PyPI version](https://img.shields.io/pypi/v/praisonaibench-python.svg)](https://pypi.org/project/praisonaibench-python/)
 
 ## 🎯 Overview
 
@@ -20,7 +21,17 @@ The Python Evaluator Plugin enables PraisonAI Bench to evaluate Python code thro
 
 ### Installation
 
-#### Using uv (Recommended)
+#### Install from PyPI (Recommended)
+
+```bash
+# Install using pip
+pip install praisonaibench-python
+
+# Or using uv
+uv pip install praisonaibench-python
+```
+
+#### Install from Source
 
 ```bash
 # Clone or download the plugin
@@ -28,13 +39,8 @@ cd praisonaibench-python
 
 # Install with uv
 uv pip install -e .
-```
 
-#### Using pip
-
-```bash
-# Install from directory
-cd praisonaibench-python
+# Or using pip
 pip install -e .
 ```
 
@@ -462,6 +468,7 @@ MIT License - see LICENSE file for details.
 
 ## 🔗 Links
 
+- [PyPI Package](https://pypi.org/project/praisonaibench-python/) - Install from PyPI
 - [PraisonAI Bench](https://github.com/MervinPraison/praisonaibench) - Main project
 - [Plugin System Documentation](https://github.com/MervinPraison/praisonaibench/blob/main/PLUGIN_SYSTEM.md)
 - [Issue Tracker](https://github.com/MervinPraison/praisonaibench/issues)
