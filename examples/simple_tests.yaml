@@ -1,0 +1,38 @@
+# Simple Python Test Suite
+# Basic examples for getting started with praisonaibench-python
+
+tests:
+  - name: "hello_world"
+    language: "python"
+    prompt: "Write Python code that prints 'Hello World'"
+    expected: "Hello World"
+  
+  - name: "basic_math"
+    language: "python"
+    prompt: "Write Python code that calculates 15 * 23 and prints the result"
+    expected: "345"
+  
+  - name: "simple_function"
+    language: "python"
+    prompt: |
+      Write a Python function called 'add' that takes two numbers and returns their sum.
+      Then call it with 5 and 3 and print the result.
+    expected: "8"
+  
+  - name: "string_manipulation"
+    language: "python"
+    prompt: |
+      Write Python code that:
+      1. Creates a string "Python Programming"
+      2. Converts it to uppercase
+      3. Prints the result
+    expected: "PYTHON PROGRAMMING"
+  
+  - name: "list_operations"
+    language: "python"
+    prompt: |
+      Write Python code that:
+      1. Creates a list [1, 2, 3, 4, 5]
+      2. Calculates the sum
+      3. Prints the result
+    expected: "15"

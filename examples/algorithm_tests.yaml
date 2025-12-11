@@ -1,0 +1,65 @@
+# Algorithm Challenge Test Suite
+# Testing various algorithmic problems
+
+tests:
+  - name: "bubble_sort"
+    language: "python"
+    prompt: |
+      Implement bubble sort algorithm in Python.
+      Sort the list [64, 34, 25, 12, 22, 11, 90] and print the sorted list.
+    expected: "[11, 12, 22, 25, 34, 64, 90]"
+  
+  - name: "binary_search"
+    language: "python"
+    prompt: |
+      Implement binary search algorithm.
+      Search for 25 in the sorted list [10, 15, 20, 25, 30, 35, 40].
+      Print the index where 25 is found (should be 3).
+    expected: "3"
+  
+  - name: "palindrome_check"
+    language: "python"
+    prompt: |
+      Write a function to check if a string is a palindrome.
+      Check if "racecar" is a palindrome and print True or False.
+    expected: "True"
+  
+  - name: "anagram_check"
+    language: "python"
+    prompt: |
+      Write a function to check if two strings are anagrams.
+      Check if "listen" and "silent" are anagrams.
+      Print True or False.
+    expected: "True"
+  
+  - name: "find_duplicates"
+    language: "python"
+    prompt: |
+      Write code to find duplicates in a list.
+      Find duplicates in [1, 2, 3, 2, 4, 5, 3].
+      Print the count of duplicate numbers (should be 2).
+    expected: "2"
+  
+  - name: "sum_of_digits"
+    language: "python"
+    prompt: |
+      Write a function that calculates the sum of digits in a number.
+      Calculate the sum of digits in 12345.
+      Print the result (should be 15).
+    expected: "15"
+  
+  - name: "remove_duplicates"
+    language: "python"
+    prompt: |
+      Write code to remove duplicates from a list whilst maintaining order.
+      Remove duplicates from [1, 2, 2, 3, 4, 4, 5].
+      Print the length of the resulting list (should be 5).
+    expected: "5"
+  
+  - name: "greatest_common_divisor"
+    language: "python"
+    prompt: |
+      Write a function to find the GCD of two numbers using Euclidean algorithm.
+      Find GCD of 48 and 18.
+      Print the result (should be 6).
+    expected: "6"

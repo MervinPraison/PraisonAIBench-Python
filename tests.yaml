@@ -1,0 +1,12 @@
+# Simple Python Test Suite for PraisonAI Bench
+
+tests:
+  - name: "hello_world"
+    language: "python"
+    prompt: "Write Python code that prints 'Hello World'"
+    expected: "Hello World"
+  
+  - name: "basic_math"
+    language: "python"
+    prompt: "Write Python code that calculates 15 * 23 and prints the result"
+    expected: "345"

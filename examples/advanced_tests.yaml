@@ -1,0 +1,87 @@
+# Advanced Python Test Suite
+# More complex examples demonstrating advanced features
+
+tests:
+  - name: "fibonacci_sequence"
+    language: "python"
+    prompt: |
+      Write a Python function that calculates the nth Fibonacci number using recursion.
+      Calculate and print the 10th Fibonacci number (should be 55).
+    expected: "55"
+  
+  - name: "factorial_function"
+    language: "python"
+    prompt: |
+      Write a Python function that calculates the factorial of a number.
+      Calculate factorial(5) and print the result.
+    expected: "120"
+  
+  - name: "prime_number_check"
+    language: "python"
+    prompt: |
+      Write a Python function that checks if a number is prime.
+      Check if 17 is prime and print True or False.
+    expected: "True"
+  
+  - name: "list_comprehension"
+    language: "python"
+    prompt: |
+      Write Python code using list comprehension to:
+      1. Create a list of squares of numbers from 1 to 5
+      2. Print the list
+    expected: "[1, 4, 9, 16, 25]"
+  
+  - name: "dictionary_operations"
+    language: "python"
+    prompt: |
+      Write Python code that:
+      1. Creates a dictionary with keys 'name', 'age', 'city'
+      2. Adds a new key 'country' with value 'USA'
+      3. Prints the number of keys in the dictionary
+    expected: "4"
+  
+  - name: "file_operations_simulation"
+    language: "python"
+    prompt: |
+      Write Python code that:
+      1. Creates a string with some text
+      2. Counts the number of words
+      3. Prints the count
+      Use the text: "Python is a powerful programming language"
+    expected: "6"
+  
+  - name: "class_definition"
+    language: "python"
+    prompt: |
+      Write a Python class called 'Calculator' with:
+      1. A method 'multiply' that takes two numbers
+      2. Create an instance and call multiply(6, 7)
+      3. Print the result
+    expected: "42"
+  
+  - name: "lambda_function"
+    language: "python"
+    prompt: |
+      Write Python code that:
+      1. Creates a lambda function to square a number
+      2. Uses it to square 8
+      3. Prints the result
+    expected: "64"
+  
+  - name: "list_sorting"
+    language: "python"
+    prompt: |
+      Write Python code that:
+      1. Creates a list [5, 2, 8, 1, 9]
+      2. Sorts it in descending order
+      3. Prints the first element (largest)
+    expected: "9"
+  
+  - name: "string_reversal"
+    language: "python"
+    prompt: |
+      Write Python code that:
+      1. Takes the string "Python"
+      2. Reverses it
+      3. Prints the reversed string
+    expected: "nohtyP"
